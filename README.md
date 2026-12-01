@@ -16,7 +16,7 @@
 
 ## Sobre
 
-Atuo com **suporte técnico e NOC**: monitoramento de redes **Cisco**, triagem de chamados no **ServiceNow** e escalonamento de incidentes para as equipes de redes, servidores, cloud e segurança. Já usei **Splunk**, **FortiMail** e **Trellix Web Gateway** na rotina de um NOC corporativo.
+Tenho experiência em **suporte técnico e NOC**: no NOC corporativo da WEG (via Positivo S+), monitorei redes **Cisco**, fiz a triagem de chamados no **ServiceNow** e escalonei incidentes para as equipes de redes, servidores, cloud e segurança, usando **Splunk**, **FortiMail** e **Trellix Web Gateway** no dia a dia.
 
 Estudo **Engenharia de Software** (UFBRA) e **cibersegurança** (Santander Open Academy / DIO). Fora do expediente, escrevo ferramentas pequenas para entender o que acontece por baixo do sistema: forense no Windows, DNS, exposição de segredos e automação.
 
