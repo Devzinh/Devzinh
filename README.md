@@ -7,6 +7,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/ronygabrieloliveira/"><img src="https://img.shields.io/badge/LinkedIn-Rony_Gabriel-0F141C?style=flat-square&logo=linkedin&logoColor=2CD3EA" alt="LinkedIn"></a>
+  <a href="mailto:ronygabmc@gmail.com"><img src="https://img.shields.io/badge/E--mail-ronygabmc%40gmail.com-0F141C?style=flat-square&logo=gmail&logoColor=EA4335" alt="E-mail ronygabmc@gmail.com"></a>
   <a href="https://wa.me/5512997429538"><img src="https://img.shields.io/badge/WhatsApp-%2812%29_99742--9538-0F141C?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp (12) 99742-9538"></a>
   <img src="https://img.shields.io/badge/Rio_de_Janeiro_ou_remoto-0F141C?style=flat-square&logo=googlemaps&logoColor=FF8A1F" alt="Rio de Janeiro ou remoto">
 </p>
@@ -123,5 +124,5 @@ No activity tracked
 </picture>
 
 <div align="center">
-<sub>Tem uma vaga de NOC, suporte ou infraestrutura? Fala comigo no <a href="https://www.linkedin.com/in/ronygabrieloliveira/">LinkedIn</a> ou no <a href="https://wa.me/5512997429538">WhatsApp</a>.</sub>
+<sub>Tem uma vaga de NOC, suporte ou infraestrutura? Fala comigo no <a href="https://www.linkedin.com/in/ronygabrieloliveira/">LinkedIn</a>, no <a href="https://wa.me/5512997429538">WhatsApp</a> ou por <a href="mailto:ronygabmc@gmail.com">e-mail</a>.</sub>
 </div>

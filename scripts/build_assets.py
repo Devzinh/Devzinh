@@ -54,7 +54,7 @@ THEMES = {
     "light": dict(
         panel="#FFFBF5", panel2="#F6EFE4", border="#E8DDCC", grid="#EFE5D6",
         text="#1B2030", muted="#586172", faint="#9AA1AD",
-        orange="#D2560A", orange_soft="#FF8A1F", cyan="#0B8394", cream="#B8742E",
+        orange="#B04606", orange_soft="#FF8A1F", cyan="#0B8394", cream="#B8742E",
         glow_op="0.16", shadow="#5A3A1A", shadow_op="0.18",
     ),
 }
