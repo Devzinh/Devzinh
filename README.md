@@ -14,7 +14,7 @@
 
 Experiência em **suporte técnico e NOC**. No NOC corporativo da WEG (via Positivo S+), monitorei redes **Cisco**, fiz a triagem de chamados no **ServiceNow** e escalonei incidentes para as equipes de redes, servidores, cloud e segurança, com **Splunk**, **FortiMail** e **Trellix Web Gateway** no dia a dia.
 
-Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santander Open Academy / DIO). Nas horas livres, escrevo ferramentas para entender o que acontece por baixo do sistema: forense no Windows, DNS, exposição de segredos e automação.
+Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santander Open Academy / DIO). Nas horas livres, escrevo ferramentas para entender o que acontece por baixo do sistema: forense no Windows, DNS e automação.
 
 > [!NOTE]
 > **Busco vaga de** NOC · Suporte N1/N2 · Help Desk · Infraestrutura · SOC N1 — Rio de Janeiro ou remoto.
@@ -61,7 +61,7 @@ Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santan
 </p>
 <p>
 <a href="https://github.com/Devzinh/dns-switcher"><img src="./assets/card-dns-switcher.svg" width="49%" alt="DNS Switcher: testa resolvedores DNS, compara a latência e configura o DNS da rede no Windows. Rust."></a>
-<img src="./assets/card-radar-leaks.svg" width="49%" alt="Radar-Leaks (repositório privado): monitora exposição de segredos em repositórios públicos, com dados sensíveis mascarados. React, Node.js, Supabase.">
+<a href="https://github.com/Devzinh/pert-calculator"><img src="./assets/card-pert.svg" width="49%" alt="PERT Calculator: estima prazos no terminal a partir dos cenários otimista, mais provável e pessimista. Python."></a>
 </p>
 
 O **GhostTrace** é meu projeto de segurança defensiva: procura indícios de **persistência** em tarefas agendadas, serviços, chaves de inicialização e arquivos residuais do Windows ([MITRE ATT&CK T1053.005](https://attack.mitre.org/techniques/T1053/005/)), a mesma verificação de um analista diante de uma máquina suspeita.
@@ -101,7 +101,6 @@ No activity tracked
 <details>
 <summary><code>$ ls outros/</code></summary>
 
-- **[PERT Calculator](https://github.com/Devzinh/pert-calculator)**: estimativa de prazos no terminal a partir dos cenários otimista, mais provável e pessimista (Python).
 - **[Exercícios C#](https://github.com/Devzinh/Exercicios-CSharp)**: lógica, orientação a objetos, algoritmos e consumo de APIs.
 - **[Estudos na DIO](https://github.com/Devzinh/Dio.me)**: códigos de cursos, bootcamps e projetos da plataforma.
 
