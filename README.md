@@ -61,7 +61,7 @@ Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santan
 </p>
 <p>
 <a href="https://github.com/Devzinh/dns-switcher"><img src="./assets/card-dns-switcher.svg" width="49%" alt="DNS Switcher: testa resolvedores DNS, compara a latência e configura o DNS da rede no Windows. Rust."></a>
-<a href="https://github.com/Devzinh/Radar-Leaks"><img src="./assets/card-radar-leaks.svg" width="49%" alt="Radar-Leaks: monitora exposição de segredos em repositórios públicos, com dados sensíveis mascarados. React, Node.js, Supabase."></a>
+<img src="./assets/card-radar-leaks.svg" width="49%" alt="Radar-Leaks (repositório privado): monitora exposição de segredos em repositórios públicos, com dados sensíveis mascarados. React, Node.js, Supabase.">
 </p>
 
 O **GhostTrace** é meu projeto de segurança defensiva: procura indícios de **persistência** em tarefas agendadas, serviços, chaves de inicialização e arquivos residuais do Windows ([MITRE ATT&CK T1053.005](https://attack.mitre.org/techniques/T1053/005/)), a mesma verificação de um analista diante de uma máquina suspeita.

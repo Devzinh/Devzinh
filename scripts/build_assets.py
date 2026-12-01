@@ -196,13 +196,16 @@ def header(theme):
 
 # ------------------------------------------------------------ project cards
 
-def card(theme, num, name, desc, stack, title):
+def card(theme, num, name, desc, stack, title, private=False):
     s = Svg(588, 250, theme, title)
     t = s.t
     panel(s, rx=16)
     s.add(f'<rect x="40" y="40" width="28" height="3" rx="1.5" fill="{t["orange"]}"/>')
     s.text(80, 46, num, "mono-700", 14, t["orange"], extra='letter-spacing="2"')
-    s.text(548, 46, "→", "mono-400", 18, t["cyan"], anchor="end")
+    if private:
+        s.text(548, 46, "privado", "mono-400", 13, t["faint"], anchor="end")
+    else:
+        s.text(548, 46, "→", "mono-400", 18, t["cyan"], anchor="end")
     s.text(40, 104, name, "sans-800", 34, t["text"], extra='letter-spacing="-1"')
     for i, line in enumerate(desc):
         s.text(40, 144 + i * 26, line, "sans-500", 17, t["muted"])
@@ -222,7 +225,7 @@ CARDS = {
         ["Rust", "Windows", "DNS"]),
     "card-radar-leaks": ("04", "Radar-Leaks",
         ["Monitora exposição de segredos em repositórios", "públicos, com dados sensíveis mascarados."],
-        ["React", "Node.js", "Supabase"]),
+        ["React", "Node.js", "Supabase"], True),
 }
 
 
@@ -249,9 +252,9 @@ def footer(theme):
 def main():
     theme = "dark"
     builds = {"header": header, "footer": footer}
-    for name, (num, title, desc, stack) in CARDS.items():
-        builds[name] = (lambda n=num, ti=title, de=desc, st=stack:
-                        lambda th: card(th, n, ti, de, st, f"{ti}: {' '.join(de)}"))()
+    for name, (num, title, desc, stack, *priv) in CARDS.items():
+        builds[name] = (lambda n=num, ti=title, de=desc, st=stack, pv=bool(priv):
+                        lambda th: card(th, n, ti, de, st, f"{ti}: {' '.join(de)}", pv))()
     for name, fn in builds.items():
         path = OUT / f"{name}.svg"
         path.write_text(fn(theme).render(), encoding="utf-8")
