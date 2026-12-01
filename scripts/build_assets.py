@@ -163,7 +163,7 @@ def pills(s, x, y, labels, color, key="mono-400", size=15, gap=10):
 # ---------------------------------------------------------------- header
 
 def header(theme):
-    s = Svg(1200, 420, theme, "Rony Gabriel (Devzinh): Suporte N1/N2, NOC e Infraestrutura")
+    s = Svg(1200, 420, theme, "Rony Gabriel (Devzinh): NOC, Suporte Técnico, Redes e Infraestrutura")
     t = s.t
     panel(s)
 
@@ -214,7 +214,7 @@ def header(theme):
     s.text(x, 98, "~/devzinh", "mono-400", 18, t["cyan"])
     s.text(x + width("~/devzinh ", "mono-400", 18), 98, "❯ whoami", "mono-400", 18, t["muted"])
     s.text(x - 3, 178, "Rony Gabriel", "sans-800", 76, t["text"], extra='letter-spacing="-2"')
-    s.text(x, 222, "Suporte N1/N2 · NOC · Infraestrutura", "sans-500", 24, t["muted"])
+    s.text(x, 222, "NOC · Suporte Técnico · Redes · Infraestrutura", "sans-500", 24, t["muted"])
 
     tag = "Monitorar, diagnosticar, escalar e resolver."
     s.text(x, 292, "›", "mono-700", 22, t["orange"])
@@ -345,52 +345,88 @@ def sessionbridge(theme):
     return s
 
 
-def pert(theme):
-    s = Svg(588, 430, theme, "PERT Calculator: estimativa de prazos com três cenários no terminal")
+def dns_switcher(theme):
+    s = Svg(588, 430, theme, "DNS Switcher: testa resolvedores DNS e configura o mais rápido no Windows")
     t = s.t
     panel(s)
 
-    # curva beta-PERT para O=2, M=5, P=12 (te = 5.67)
-    import math
-    o, m, p = 2.0, 5.0, 12.0
-    a = 1 + 4 * (m - o) / (p - o)
-    b = 1 + 4 * (p - m) / (p - o)
-    x0, x1, base, hmax = 60, 528, 132, 74
-    xs = [i / 200 for i in range(201)]
-    ys = [(u ** (a - 1)) * ((1 - u) ** (b - 1)) for u in xs]
-    peak = max(ys)
-    pts = [(x0 + u * (x1 - x0), base - v / peak * hmax) for u, v in zip(xs, ys)]
-    d = "M" + " L".join(f"{px:.1f} {py:.1f}" for px, py in pts)
-    s.add(f'<path d="{d} L{x1} {base} L{x0} {base}Z" fill="{t["cyan"]}" fill-opacity="0.08"/>')
-    s.add(f'<line x1="{x0}" y1="{base}" x2="{x1}" y2="{base}" stroke="{t["border"]}" stroke-width="2"/>')
-    s.add(
-        f'<path class="curve" d="{d}" fill="none" stroke="{t["cyan"]}" stroke-width="3" '
-        f'stroke-linecap="round" pathLength="100" stroke-dasharray="100"/>'
-    )
+    # barras ilustrativas de latência por resolvedor (sem valores reais)
+    rows = [("1.1.1.1", 0.38), ("8.8.8.8", 0.55), ("9.9.9.9", 0.72), ("ISP", 0.95)]
+    bx, bw = 160, 340
+    for i, (label, frac) in enumerate(rows):
+        y = 52 + i * 30
+        best = i == 0
+        color = t["orange"] if best else t["cyan"]
+        s.text(48, y + 14, label, "mono-700" if best else "mono-400", 14, color if best else t["muted"])
+        s.add(f'<rect x="{bx}" y="{y}" width="{bw}" height="18" rx="9" fill="{t["panel2"]}" stroke="{t["border"]}"/>')
+        s.add(
+            f'<rect class="bar" style="animation-delay:{0.3 + i*0.25:.2f}s" x="{bx}" y="{y}" '
+            f'width="{bw*frac:.1f}" height="18" rx="9" fill="{color}" fill-opacity="{0.85 if best else 0.45}"/>'
+        )
+        if best:
+            s.add('<g class="pick">')
+            s.text(bx + bw + 14, y + 14, "✓", "mono-700", 15, t["orange"])
+            s.add("</g>")
     s.css.append(
-        ".curve{animation:draw 1.8s ease-out .3s both}"
-        "@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}"
-        ".te{animation:fade .5s ease-out 1.8s both}@keyframes fade{from{opacity:0}to{opacity:1}}"
+        f".bar{{transform-origin:{bx}px 0;animation:bar .9s ease-out both}}"
+        "@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+        ".pick{animation:fade .4s ease-out 1.6s both}@keyframes fade{from{opacity:0}to{opacity:1}}"
     )
-    def X(v):
-        return x0 + (v - o) / (p - o) * (x1 - x0)
-    for v, lab in [(o, "O"), (m, "M"), (p, "P")]:
-        s.add(f'<line x1="{X(v):.1f}" y1="{base}" x2="{X(v):.1f}" y2="{base+6}" stroke="{t["muted"]}" stroke-width="2"/>')
-        s.text(X(v), base + 24, lab, "mono-700", 13, t["muted"], anchor="middle")
-    te = (o + 4 * m + p) / 6
-    s.add(
-        f'<g class="te"><line x1="{X(te):.1f}" y1="{base}" x2="{X(te):.1f}" y2="{base-hmax-18}" '
-        f'stroke="{t["orange"]}" stroke-width="2" stroke-dasharray="4 4"/>'
-    )
-    s.text(X(te) + 10, base - hmax - 12, "tₑ = (O + 4M + P) / 6", "mono-400", 13, t["orange"])
-    s.add("</g>")
-
     card_text(
-        s, 40, 190, "03", "PERT Calculator",
-        "Como estimar um prazo com incerteza?",
-        ["Combina cenários otimista, provável e pessimista",
-         "e gera prazo esperado, desvio padrão e variância."],
-        ["Python", "CLI", "PERT"], name_size=34, inline_link=True,
+        s, 40, 190, "03", "DNS Switcher",
+        "Qual DNS responde mais rápido na sua rede?",
+        ["Testa resolvedores, compara a latência e aplica",
+         "o DNS escolhido na interface de rede do Windows."],
+        ["Rust", "Windows", "DNS", "redes"], name_size=34, inline_link=True,
+    )
+    return s
+
+
+def radar_leaks(theme):
+    s = Svg(588, 430, theme, "Radar-Leaks: monitora exposição de segredos em repositórios públicos")
+    t = s.t
+    panel(s)
+
+    # radar com varredura e achados mascarados
+    cx, cy, r = 112, 102, 66
+    for rr in (r, r * 0.66, r * 0.33):
+        s.add(f'<circle cx="{cx}" cy="{cy}" r="{rr:.1f}" fill="none" stroke="{t["border"]}" stroke-width="1.5"/>')
+    s.add(f'<line x1="{cx-r}" y1="{cy}" x2="{cx+r}" y2="{cy}" stroke="{t["border"]}"/>')
+    s.add(f'<line x1="{cx}" y1="{cy-r}" x2="{cx}" y2="{cy+r}" stroke="{t["border"]}"/>')
+    s.add(
+        f'<defs><linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">'
+        f'<stop offset="0" stop-color="{t["cyan"]}" stop-opacity="0"/>'
+        f'<stop offset="1" stop-color="{t["cyan"]}" stop-opacity="0.35"/></linearGradient></defs>'
+        f'<g class="sweep"><path d="M{cx} {cy} L{cx+r} {cy} A{r} {r} 0 0 0 {cx+r*0.7071:.1f} {cy-r*0.7071:.1f} Z" '
+        f'fill="url(#sweep)"/><line x1="{cx}" y1="{cy}" x2="{cx+r}" y2="{cy}" stroke="{t["cyan"]}" stroke-width="2"/></g>'
+    )
+    for i, (dx, dy) in enumerate([(30, -28), (-36, 20), (14, 40)]):
+        s.add(f'<circle class="blip" style="animation-delay:{0.6 + i*1.1:.1f}s" cx="{cx+dx}" cy="{cy+dy}" r="5" fill="{t["orange"]}"/>')
+    s.css.append(
+        f".sweep{{transform-origin:{cx}px {cy}px;animation:sweep 3.3s linear infinite}}"
+        "@keyframes sweep{to{transform:rotate(-360deg)}}"
+        ".blip{animation:blip 3.3s ease-out infinite}"
+        "@keyframes blip{0%{opacity:0}8%{opacity:1}70%,100%{opacity:0}}"
+    )
+    px, py = 222, 46
+    finds = [("AWS_SECRET_KEY", "AKIA••••••••"), ("GITHUB_TOKEN", "ghp_••••••••"), ("DB_PASSWORD", "••••••••••")]
+    for i, (k, v) in enumerate(finds):
+        y = py + 22 + i * 40
+        s.add(f'<g class="row" style="animation-delay:{0.4 + i*0.35:.2f}s">')
+        s.add(f'<rect x="{px}" y="{y-20}" width="326" height="30" rx="8" fill="{t["panel2"]}" stroke="{t["border"]}"/>')
+        s.text(px + 12, y, k, "mono-700", 13, t["orange"])
+        s.text(px + 314, y, v, "mono-400", 13, t["muted"], anchor="end")
+        s.add("</g>")
+    s.css.append(
+        ".row{animation:row .35s ease-out both}"
+        "@keyframes row{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}"
+    )
+    card_text(
+        s, 40, 190, "04", "Radar-Leaks",
+        "Algum segredo vazou num repositório público?",
+        ["Monitora eventos de exposição de segredos e",
+         "mostra os achados com os dados sensíveis mascarados."],
+        ["React", "Node.js", "Supabase"], name_size=34, inline_link=True,
     )
     return s
 
@@ -418,7 +454,8 @@ def footer(theme):
 
 def main():
     builds = {"header": header, "card-ghosttrace": ghosttrace,
-              "card-sessionbridge": sessionbridge, "card-pert": pert, "footer": footer}
+              "card-sessionbridge": sessionbridge, "card-dns-switcher": dns_switcher,
+              "card-radar-leaks": radar_leaks, "footer": footer}
     for name, fn in builds.items():
         for theme in THEMES:
             path = OUT / f"{name}-{theme}.svg"
