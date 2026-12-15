@@ -84,21 +84,6 @@ idiomas       português nativo · inglês intermediário · espanhol intermedi�
 ```
 
 <details>
-<summary><code>$ wakatime --week</code></summary>
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 24 October 2026 - To: 31 October 2026
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-</details>
-
-<details>
 <summary><code>$ ls outros/</code></summary>
 
 - **[Exercícios C#](https://github.com/Devzinh/Exercicios-CSharp)**: lógica, orientação a objetos, algoritmos e consumo de APIs.
