@@ -22,7 +22,7 @@ Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santan
 ### `$ cat experiencia.log`
 
 ```
-2026.10           Técnico de Suporte Júnior (NOC)
+2026.10           Técnico de Suporte Júnior (NOC) — 14 dias
                   Positivo S+ · SGI (Serviço Global de TI) da WEG
   ├─ monitoramento de switches core e roteadores Cisco; incidentes de
   │  conectividade em filiais no Brasil e no exterior
@@ -69,12 +69,12 @@ O **GhostTrace** é meu projeto de segurança defensiva: procura indícios de **
 ### `$ cat formacao.txt`
 
 ```
-2026 – 2030   Engenharia de Software · UFBRA                     cursando
+2026 – dez/2029   Engenharia de Software · UFBRA (2º semestre)     cursando
 2017 – 2019   Curso de Informática · Microcamp
 
 2026          Cibersegurança do Zero à Prática
               Santander Open Academy / DIO · 37 h               em andamento
-2026          Cursos livres DIO
+2026          Cursos livres DIO — em andamento
               ├─ Fundamentos de Redes de Computadores
               ├─ Sistemas Operacionais e Máquinas Virtuais
               ├─ Princípios e Fundamentos de Cibersegurança
