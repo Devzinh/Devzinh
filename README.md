@@ -1,100 +1,40 @@
-<div align="center">
+# Rony Gabriel Oliveira | Suporte N1, Help Desk, Service Desk, NOC Júnior ou SOC Júnior
 
-<img src="./assets/header.svg" width="100%" alt="Rony Gabriel: NOC, Suporte Técnico, Redes e Infraestrutura. Disponível no Rio de Janeiro ou remoto.">
+Técnico de suporte júnior em São Cristóvão, Rio de Janeiro, buscando a primeira vaga estável em Suporte N1, Help Desk, Service Desk, NOC Júnior ou SOC Júnior, no Rio de Janeiro ou remoto. Estudante de Engenharia de Software na UFBRA, com experiência recente em NOC na Positivo S+ (alocado no SGI da WEG), passagem anterior como Controlador de Tráfego na EBCO Systems e atuação voluntária em suporte para cerca de 500 usuários.
 
-<a href="https://www.linkedin.com/in/ronygabrieloliveira/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=2CD3EA" alt="LinkedIn"></a>
-<a href="mailto:ronygabmc@gmail.com"><img src="https://img.shields.io/badge/ronygabmc@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=FF8A1F" alt="E-mail ronygabmc@gmail.com"></a>
-<a href="https://wa.me/5512997429538"><img src="https://img.shields.io/badge/(12)_99742--9538-0D1117?style=for-the-badge&logo=whatsapp&logoColor=3FD17A" alt="WhatsApp (12) 99742-9538"></a>
+## Experiência
 
-</div>
+**Técnico de Suporte Júnior NOC, Positivo S+ (alocado no SGI da WEG)** | out/2026 (14 dias)
+- Monitoramento Cisco e uso de Windows Server e SSH/PuTTY.
+- Triagem de 20 a 30 chamados por dia no ServiceNow e escalonamento para N2.
+- Atuação com Splunk, FortiMail e Trellix Web Gateway.
 
-<br>
+**Controlador de Tráfego, EBCO Systems (Porto do Rio)** | out/2025 a set/2026
 
-### `$ cat sobre.md`
+**Voluntário de Staff e Suporte, Comunidade FluxoRP** | 2019 a 2020
+- Suporte a cerca de 500 usuários.
 
-Experiência em **suporte técnico e NOC**. No NOC corporativo da WEG (via Positivo S+), monitorei redes **Cisco**, fiz a triagem de chamados no **ServiceNow** e escalonei incidentes para as equipes de redes, servidores, cloud e segurança, com **Splunk**, **FortiMail** e **Trellix Web Gateway** no dia a dia.
+## Ferramentas
 
-Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santander Open Academy / DIO). Nas horas livres, escrevo ferramentas para entender o que acontece por baixo do sistema: forense no Windows, DNS e automação.
+- **Chamados, monitoramento e segurança:** ServiceNow, Splunk, FortiMail, Trellix, Cisco
+- **Sistemas e acesso remoto:** Windows 10/11, Windows Server, Linux básico, AnyDesk, TeamViewer, RustDesk, SSH/PuTTY
+- **Versionamento e programação:** Git, Python básico, C# iniciante
 
-> [!NOTE]
-> **Busco vaga de** NOC · Suporte N1 · Help Desk · Infraestrutura · SOC N1, Rio de Janeiro ou remoto.
+## Projetos
 
-### `$ cat experiencia.log`
+- [dns-switcher](https://github.com/Devzinh/dns-switcher): Rust, troca DNS do Windows e mede resolvedores.
+- [GhostTrace](https://github.com/Devzinh/GhostTrace): C#, demo forense Windows feita com apoio de IA.
+- [sessionbridge](https://github.com/Devzinh/sessionbridge): Python, Playwright e MCP.
+- [pert-calculator](https://github.com/Devzinh/pert-calculator): Python, estimativa PERT no terminal.
 
-```
-2026.10           Técnico de Suporte Júnior (NOC): 14 dias
-                  Positivo S+ · SGI (Serviço Global de TI) da WEG
-  ├─ monitoramento de switches core e roteadores Cisco; incidentes de
-  │  conectividade em filiais no Brasil e no exterior
-  ├─ triagem e tratamento de 20 a 30 chamados/dia no ServiceNow
-  ├─ liberação de MAC e acesso remoto via SSH/PuTTY
-  ├─ análise de eventos com Splunk e FortiMail; categorização de sites
-  │  no Trellix Web Gateway
-  ├─ escalonamento para redes, servidores, cloud e segurança
-  └─ rondas presenciais no data center e verificação de equipamentos
+## Formação
 
-2025.10 – 2026.09 Controlador de Tráfego
-                  EBCO Systems · MultiTerminais, Porto do Rio de Janeiro
-  └─ orientação de motoristas na inspeção por scanner de raio-X em área
-     alfandegária, seguindo protocolos operacionais e de segurança
+- **Engenharia de Software**, UFBRA (em andamento, conclusão prevista em dez/2029)
+- **Curso livre de Informática**, Microcamp (2017 a 2019)
+- **Certificado:** Cisco Packet Tracer
+- **Idiomas:** inglês intermediário e espanhol intermediário
 
-2019 – 2020       Staff / Suporte Técnico (voluntário)
-                  FluxoRP e comunidades de jogos · ~500 usuários
-  ├─ tickets: triagem, resolução e escalonamento
-  └─ administração de servidor e investigação de denúncias de hacks
-```
+## Contato
 
-### `$ ls stack/`
-
-| área | ferramentas |
-| --- | --- |
-| **redes** | `TCP/IP` `IPv4/IPv6` `DNS` `Cisco` `switches` `roteadores` `access points` `liberação de MAC` `regras de firewall` `Wireshark (básico)` |
-| **monitoramento & segurança** | `ServiceNow` `Splunk` `FortiMail` `Trellix Web Gateway` `MITRE ATT&CK` |
-| **sistemas & ferramentas** | `Windows 10/11` `Windows Server` `Linux (básico)` `Kali Linux` `VMware` `SSH` `PuTTY` `PowerShell` `Git` |
-| **programação** | `Python` `C#`: noções, aplicadas nos projetos abaixo |
-
-### `$ ls projetos/`
-
-<p>
-<a href="https://github.com/Devzinh/GhostTrace"><img src="./assets/card-ghosttrace.svg" width="49%" alt="GhostTrace: análise forense local de persistência, execução e vestígios de software no Windows. C#, .NET."></a>
-<a href="https://github.com/Devzinh/sessionbridge"><img src="./assets/card-sessionbridge.svg" width="49%" alt="SessionBridge: integra clientes de IA a sessões persistentes de navegador, com intervenção humana no login. Python, Playwright, MCP."></a>
-</p>
-<p>
-<a href="https://github.com/Devzinh/dns-switcher"><img src="./assets/card-dns-switcher.svg" width="49%" alt="DNS Switcher: testa resolvedores DNS, compara a latência e configura o DNS da rede no Windows. Rust."></a>
-<a href="https://github.com/Devzinh/pert-calculator"><img src="./assets/card-pert.svg" width="49%" alt="PERT Calculator: estima prazos no terminal a partir dos cenários otimista, mais provável e pessimista. Python."></a>
-</p>
-
-O **GhostTrace** é meu projeto de segurança defensiva: procura indícios de **persistência** em tarefas agendadas, serviços, chaves de inicialização e arquivos residuais do Windows ([MITRE ATT&CK T1053.005](https://attack.mitre.org/techniques/T1053/005/)), a mesma verificação de um analista diante de uma máquina suspeita.
-
-### `$ cat formacao.txt`
-
-```
-2026 – dez/2029   Engenharia de Software · UFBRA (2º semestre)     cursando
-2017 – 2019   Curso de Informática · Microcamp
-
-2026          Cibersegurança do Zero à Prática
-              Santander Open Academy / DIO · 37 h               em andamento
-2026          Cursos livres DIO, em andamento
-              ├─ Fundamentos de Redes de Computadores
-              ├─ Sistemas Operacionais e Máquinas Virtuais
-              ├─ Princípios e Fundamentos de Cibersegurança
-              └─ Fundamentos de Testes de Invasão
-
-idiomas       português nativo · inglês intermediário · espanhol intermediário
-```
-
-<details>
-<summary><code>$ ls outros/</code></summary>
-
-- **[Exercícios C#](https://github.com/Devzinh/Exercicios-CSharp)**: lógica, orientação a objetos, algoritmos e consumo de APIs.
-
-
-</details>
-
-<br>
-
-<img src="./assets/footer.svg" width="100%" alt="Obrigado pela visita. O mascote Devzinh espia pela borda.">
-
-<div align="center">
-<sub>Vaga de NOC, suporte ou infraestrutura? <a href="https://www.linkedin.com/in/ronygabrieloliveira/">LinkedIn</a> · <a href="mailto:ronygabmc@gmail.com">e-mail</a> · <a href="https://wa.me/5512997429538">WhatsApp</a></sub>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronygabrieloliveira)
+[![Email](https://img.shields.io/badge/Email-ronygabmc%40gmail.com-444444?style=flat&logo=gmail&logoColor=white)](mailto:ronygabmc@gmail.com)
