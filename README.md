@@ -17,12 +17,12 @@ Experiência em **suporte técnico e NOC**. No NOC corporativo da WEG (via Posit
 Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santander Open Academy / DIO). Nas horas livres, escrevo ferramentas para entender o que acontece por baixo do sistema: forense no Windows, DNS e automação.
 
 > [!NOTE]
-> **Busco vaga de** NOC · Suporte N1/N2 · Help Desk · Infraestrutura · SOC N1 — Rio de Janeiro ou remoto.
+> **Busco vaga de** NOC · Suporte N1 · Help Desk · Infraestrutura · SOC N1, Rio de Janeiro ou remoto.
 
 ### `$ cat experiencia.log`
 
 ```
-2026.10           Técnico de Suporte Júnior (NOC) — 14 dias
+2026.10           Técnico de Suporte Júnior (NOC): 14 dias
                   Positivo S+ · SGI (Serviço Global de TI) da WEG
   ├─ monitoramento de switches core e roteadores Cisco; incidentes de
   │  conectividade em filiais no Brasil e no exterior
@@ -51,7 +51,7 @@ Estudante de **Engenharia de Software** (UFBRA) e de **cibersegurança** (Santan
 | **redes** | `TCP/IP` `IPv4/IPv6` `DNS` `Cisco` `switches` `roteadores` `access points` `liberação de MAC` `regras de firewall` `Wireshark (básico)` |
 | **monitoramento & segurança** | `ServiceNow` `Splunk` `FortiMail` `Trellix Web Gateway` `MITRE ATT&CK` |
 | **sistemas & ferramentas** | `Windows 10/11` `Windows Server` `Linux (básico)` `Kali Linux` `VMware` `SSH` `PuTTY` `PowerShell` `Git` |
-| **programação** | `Python` `C#` — noções, aplicadas nos projetos abaixo |
+| **programação** | `Python` `C#`: noções, aplicadas nos projetos abaixo |
 
 ### `$ ls projetos/`
 
@@ -74,7 +74,7 @@ O **GhostTrace** é meu projeto de segurança defensiva: procura indícios de **
 
 2026          Cibersegurança do Zero à Prática
               Santander Open Academy / DIO · 37 h               em andamento
-2026          Cursos livres DIO — em andamento
+2026          Cursos livres DIO, em andamento
               ├─ Fundamentos de Redes de Computadores
               ├─ Sistemas Operacionais e Máquinas Virtuais
               ├─ Princípios e Fundamentos de Cibersegurança
@@ -87,7 +87,7 @@ idiomas       português nativo · inglês intermediário · espanhol intermedi�
 <summary><code>$ ls outros/</code></summary>
 
 - **[Exercícios C#](https://github.com/Devzinh/Exercicios-CSharp)**: lógica, orientação a objetos, algoritmos e consumo de APIs.
-- **[Estudos na DIO](https://github.com/Devzinh/Dio.me)**: códigos de cursos, bootcamps e projetos da plataforma.
+
 
 </details>
 
